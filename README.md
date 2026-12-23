@@ -4,7 +4,7 @@ This repository hosts signed Windows x86_64 portable releases for O2jam-Editor. 
 
 ## Latest stable
 
-[O2jam-Editor 0.1.3](https://github.com/LostCHoco/O2jam-Editor-Releases/releases/tag/v0.1.3-stable.20261125.1)
+[Download the latest release](https://github.com/LostCHoco/O2jam-Editor-Releases/releases/latest)
 
 ## Choosing a release
 
